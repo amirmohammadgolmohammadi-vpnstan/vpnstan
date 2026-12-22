@@ -18,5 +18,7 @@ export default [
  "ALTER TABLE products ADD COLUMN group_id INTEGER",
  "ALTER TABLE products ADD COLUMN days INTEGER NOT NULL DEFAULT 30",
  "ALTER TABLE panel_connections ADD COLUMN login_url TEXT",
- "CREATE TABLE IF NOT EXISTS receipts(order_id TEXT PRIMARY KEY,mime TEXT NOT NULL,data BLOB NOT NULL)"
+ "CREATE TABLE IF NOT EXISTS receipts(order_id TEXT PRIMARY KEY,mime TEXT NOT NULL,data BLOB NOT NULL)",
+ "CREATE TABLE IF NOT EXISTS messages(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,from_admin INTEGER NOT NULL DEFAULT 0,body TEXT NOT NULL,seen INTEGER NOT NULL DEFAULT 0,created_at INTEGER NOT NULL)",
+ "CREATE INDEX IF NOT EXISTS idx_messages_user ON messages(user_id,created_at)"
 ];

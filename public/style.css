@@ -61,3 +61,39 @@ input[type=file].field{font-size:14px}
 [data-theme] :is(.side button.active,.side button:hover){background:var(--line)}
 [data-theme] .table :is(th,td){border-color:var(--line)}
 [data-theme] :is(.close,.box a,.footer a,.modal a){color:var(--hi)}
+
+/* ===== لینک‌های پایین سایت و پشتیبانی ===== */
+.footlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin-bottom:14px}.footlinks a{color:var(--text);text-decoration:none;font-weight:700}
+#products{scroll-margin-top:100px}.features{margin-top:24px}.footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}.dash{padding-bottom:90px}
+.fab{position:fixed;right:calc(16px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:10;border:0;border-radius:30px;padding:13px 18px;background:linear-gradient(135deg,#6825e8,#087fd0);color:#fff;font-weight:700;box-shadow:0 6px 20px #0008}
+.chat{position:fixed;right:calc(12px + env(safe-area-inset-right));bottom:calc(80px + env(safe-area-inset-bottom));z-index:11;width:min(360px,calc(100% - 24px));background:#101a38;border:1px solid #304577;border-radius:18px;padding:12px}
+.chathead{display:flex;justify-content:space-between;align-items:center}
+.msgs{height:min(320px,42vh);overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:8px 0}
+.msg{align-self:flex-start;max-width:85%;background:#1a2a50;border-radius:12px;padding:8px 12px;overflow-wrap:anywhere}.msg.me{align-self:flex-end;background:#3c2390;color:#fff}.msg p{margin:0;white-space:pre-wrap}.msg small{opacity:.7;font-size:10px}
+.chatform{display:flex;gap:8px;align-items:center}.chatform textarea{flex:1;resize:none}
+.ticket{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);color:var(--text);padding:12px 4px}.preview{width:100%;color:var(--muted);overflow-wrap:anywhere}
+.badge{display:inline-block;background:#e0355f;color:#fff;border-radius:10px;padding:0 7px;margin-inline-start:6px;font-size:11px}.badge[hidden]{display:none}
+[data-theme] :is(.chat,.msg){background:var(--card);border:1px solid var(--line);color:var(--text)}[data-theme] .msg.me{background:var(--line)}[data-theme] .fab{background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--on)}
+.choice{display:block;width:100%;margin:10px 0;padding:16px}.back{background:none;border:0;color:inherit;min-height:44px}.chat{max-height:calc(100% - 100px);overflow-y:auto}.chat .hint{margin:4px 0 0}
+
+/* ===== بیضی زبان و تم + سبد خرید ===== */
+.toolpill{display:inline-flex;gap:6px;padding:4px;border:1px solid var(--line);border-radius:999px;background:#ffffff0d}
+.tool,.cartbtn{width:34px;height:34px;padding:0;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);display:inline-grid;place-items:center;font-size:12px;font-weight:700;line-height:1;touch-action:manipulation}
+.cartbtn{position:relative;width:42px;height:42px;font-size:18px}.cartbtn .badge{position:absolute;top:-5px;inset-inline-end:-5px;margin:0}
+.cartline{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.qty{display:flex;align-items:center;gap:8px}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:inherit;font-size:20px}
+.toast{bottom:auto;top:calc(12px + env(safe-area-inset-top));pointer-events:none}
+
+/* ===== آیکون‌های اختصاصی و دکمه‌های دایره‌ای ===== */
+:root{--ico1:#c084fc;--ico2:#22d3ee}
+[data-theme=light]{--ico1:#6d28d9;--ico2:#0369a1}[data-theme=gold]{--ico1:#ffe29a;--ico2:#d99a1e}[data-theme=emerald]{--ico1:#86efac;--ico2:#14b8a6}[data-theme=ruby]{--ico1:#ffb3c6;--ico2:#f43f70}[data-theme=ocean]{--ico1:#a5f3fc;--ico2:#0ea5e9}
+.g1{stop-color:var(--ico1)}.g2{stop-color:var(--ico2)}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}.ico .f{fill:currentColor;fill-opacity:.18}
+.trust b.medal,.feature b.medal{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;border:1px solid #ffffff24;background:radial-gradient(circle at 30% 25%,#ffffff26,#ffffff05 70%);box-shadow:inset 0 1px 0 #ffffff30,0 8px 18px #0005}
+[data-theme=light] :is(.trust,.feature) b.medal{border-color:var(--line);box-shadow:0 6px 16px #1b25501f}
+.medal .ico{width:28px;height:28px;stroke:url(#icoGrad)}.medal .ico .f{fill:url(#icoGrad);fill-opacity:.25}
+.actions{gap:8px}.iconbtn,.cartbtn{width:42px;height:42px;padding:0;border-radius:50%;display:inline-grid;place-items:center;border:1px solid var(--line);background:#ffffff0d;color:var(--text);touch-action:manipulation}
+.iconbtn.primary{background:linear-gradient(135deg,#6825e8,#087fd0);border-color:transparent;color:#fff}[data-theme] .iconbtn.primary{background:linear-gradient(135deg,var(--a1),var(--a2));color:var(--on)}
+.tool .ico{width:18px;height:18px}
+.fab,.choice{display:flex;align-items:center;justify-content:center;gap:9px}
+.close{display:inline-grid;place-items:center}

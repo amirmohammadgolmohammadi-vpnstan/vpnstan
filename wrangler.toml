@@ -11,5 +11,8 @@ run_worker_first = ["/api/*"]
 binding = "DB"
 database_name = "ahbvolstan-db"
 
+[ai]
+binding = "AI"
+
 [vars]
 SITE_NAME = "AHBVOLSTAN"
