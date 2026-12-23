@@ -117,3 +117,6 @@ body[data-page] main{min-height:60vh}
 .brandcard{display:block;text-decoration:none;color:inherit;cursor:pointer}
 .contactbox .btn,.brandcard .btn{display:block;text-decoration:none;overflow-wrap:anywhere}
 .footer #footer a{color:#7cc8ff}[data-theme] .footer #footer a{color:var(--hi)}
+/* محصولات فقط در صفحه‌ی خودشان */
+body:not([data-page]) main>#products{display:none}
+.hero a.btn{text-decoration:none}
