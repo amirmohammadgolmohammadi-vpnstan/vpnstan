@@ -23,5 +23,7 @@ export default [
  "CREATE INDEX IF NOT EXISTS idx_messages_user ON messages(user_id,created_at)",
  "ALTER TABLE users ADD COLUMN phone TEXT",
  "ALTER TABLE users ADD COLUMN banned INTEGER NOT NULL DEFAULT 0",
- "CREATE UNIQUE INDEX IF NOT EXISTS idx_users_phone ON users(phone)"
+ "CREATE UNIQUE INDEX IF NOT EXISTS idx_users_phone ON users(phone)",
+ "CREATE TABLE IF NOT EXISTS product_images(product_id TEXT PRIMARY KEY,mime TEXT NOT NULL,data BLOB NOT NULL)",
+ "ALTER TABLE products ADD COLUMN image_v INTEGER"
 ];
