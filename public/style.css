@@ -120,3 +120,8 @@ body[data-page] main{min-height:60vh}
 /* محصولات فقط در صفحه‌ی خودشان */
 body:not([data-page]) main>#products{display:none}
 .hero a.btn{text-decoration:none}
+/* ===== عکس‌های آماده و حالت ویرایش ===== */
+.presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:6px 0 10px}
+.presets button{padding:4px;border:2px solid var(--line);border-radius:12px;background:transparent;color:inherit;font-size:12px}.presets img{display:block;width:100%;aspect-ratio:4/3;border-radius:8px}
+.presets button[aria-pressed=true]{border-color:#37d399;box-shadow:0 0 0 2px #37d39966}
+.editbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}#productForm{scroll-margin-top:130px}
