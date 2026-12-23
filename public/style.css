@@ -125,3 +125,35 @@ body:not([data-page]) main>#products{display:none}
 .presets button{padding:4px;border:2px solid var(--line);border-radius:12px;background:transparent;color:inherit;font-size:12px}.presets img{display:block;width:100%;aspect-ratio:4/3;border-radius:8px}
 .presets button[aria-pressed=true]{border-color:#37d399;box-shadow:0 0 0 2px #37d39966}
 .editbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}#productForm{scroll-margin-top:130px}
+
+/* ===== بهینه‌سازی گوشی، تبلت، لپ‌تاپ و کامپیوتر ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;background-repeat:no-repeat;background-color:#050a1a}
+[data-theme] body{background-color:var(--bg)}
+input.field,select.field,textarea.field,input[type=file].field{font-size:16px} /* جلوگیری از زوم خودکار آیفون */
+@media(min-width:1600px){.wrap{max-width:1400px}}
+@media(max-width:700px){
+ .top .nav{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:8px;padding-bottom:8px;min-height:0}
+ .top .brand{font-size:16px;text-align:start}.top .brand small{display:none}
+ .top .actions{width:auto;flex-wrap:nowrap;gap:5px;margin:0}
+ .top .iconbtn,.top .cartbtn{width:38px;height:38px;min-height:38px}
+ .toolpill{gap:3px;padding:3px}.tool{width:30px;height:30px;min-height:30px}
+ /* منوی مدیریت: همه‌ی گزینه‌ها بدون اسکرول افقی */
+ .dash .side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:visible;position:static;width:auto;padding:8px}
+ .dash .side button{width:100%;margin:0;min-height:46px;padding:6px 4px;font-size:13px;white-space:normal;text-align:center;border:1px solid var(--line)}
+ .dash{display:block}.dashmain{min-width:0;margin-top:14px}
+ .product{min-height:0;height:auto}.product .price{margin-top:12px}
+ .fab{width:52px;height:52px;padding:0;border-radius:50%;right:calc(12px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom))}
+ .fab span{display:none}.fab .ico{width:24px;height:24px}
+ .chat{left:8px;right:8px;width:auto;bottom:calc(72px + env(safe-area-inset-bottom));max-height:calc(100% - 84px);max-height:calc(100dvh - 84px)}
+ .msgs{height:38vh;height:38dvh}
+}
+@media(max-width:350px){.top .brand{width:100%;text-align:center}.top .actions{width:100%;justify-content:center}.dash .side{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* گوشی در حالت افقی */
+@media(max-height:500px){.top{position:static}.msgs{height:30vh}}
+/* تبلت و گوشی افقی: منوی مدیریت چندردیفه */
+@media(max-width:900px){
+ .dash{display:block}.dashmain{min-width:0;margin-top:14px}
+ .dash .side{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:6px;overflow:visible;position:static;width:auto;height:auto;padding:8px}
+ .dash .side button{width:100%;margin:0;min-height:46px;padding:6px 4px;font-size:13px;white-space:normal;text-align:center;border:1px solid var(--line)}
+}

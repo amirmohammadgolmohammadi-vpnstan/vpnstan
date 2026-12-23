@@ -34,7 +34,7 @@ function chatForm(box,load,send){
  const timer=setInterval(()=>{if(!list.isConnected||list.closest('[hidden]'))return clearInterval(timer);if(!document.hidden)refresh().catch(()=>{})},8000);
 }
 function supportButton(){
- const b=document.createElement('button');b.type='button';b.className='fab';b.innerHTML=ico('chat')+'<span>پشتیبانی</span>';document.body.append(b);
+ const b=document.createElement('button');b.type='button';b.className='fab';b.setAttribute('aria-label','پشتیبانی');b.innerHTML=ico('chat')+'<span>پشتیبانی</span>';document.body.append(b);
  b.onclick=()=>{
   if(!me){toast('برای پیام به پشتیبانی ابتدا وارد شوید.');return authModal('login')}
   const old=$('.chat');if(old)return old.remove();
