@@ -103,3 +103,17 @@ input[type=file].field{font-size:14px}
 .thumb{width:40px;height:40px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-inline-end:8px}
 .imgfield{display:block;margin-top:6px}.imgremove{display:block;margin:6px 0 12px;font-size:13px}
 .copybtn{display:inline-flex;align-items:center;gap:8px;margin:6px 0}
+
+/* ===== صفحه‌های جداگانه ===== */
+.subpage,.backhome{display:none}
+body[data-page] main>section{display:none}
+body[data-page] .backhome{display:inline-block;margin-top:18px}
+body[data-page=products] main>#products,body[data-page=brands] [data-view=brands],body[data-page=contact] [data-view=contact]{display:block}
+body[data-page] main{min-height:60vh}
+.brandgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:center}
+.contactbox,#contactBox{display:flex;flex-direction:column;gap:10px;text-align:center}
+.footlinks a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.backhome{text-decoration:none}
+.brandcard{display:block;text-decoration:none;color:inherit;cursor:pointer}
+.contactbox .btn,.brandcard .btn{display:block;text-decoration:none;overflow-wrap:anywhere}
+.footer #footer a{color:#7cc8ff}[data-theme] .footer #footer a{color:var(--hi)}
